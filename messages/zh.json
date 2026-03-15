@@ -1,0 +1,133 @@
+{
+  "brand": "ESG治理商城",
+  "nav": {
+    "home": "首页",
+    "allProducts": "全部产品",
+    "about": "关于我们",
+    "contact": "联系方式",
+    "cart": "购物车",
+    "account": "个人中心",
+    "favorites": "收藏",
+    "login": "登录",
+    "logout": "退出"
+  },
+  "home": {
+    "heroTitle": "从今天开始，践行可持续",
+    "heroSubtitle": "Together, Let's make earth happy!",
+    "heroDesc": "我们致力于通过绿色消费与ESG理念，连接企业与个人，让每一次选择都为地球减负。",
+    "featuredTitle": "精选商品",
+    "featuredCta": "查看全部",
+    "brandTitle": "品牌介绍",
+    "brandDesc": "ESG治理商城以环境、社会与公司治理为核心，精选绿色、可持续商品，助力企业与个人轻松参与可持续消费。",
+    "ctaTitle": "开启你的绿色消费之旅",
+    "ctaButton": "浏览全部产品",
+    "impactTitle": "我们的影响",
+    "impactStats": "携手共筑可持续未来"
+  },
+  "category": {
+    "title": "全部产品",
+    "sort": "排序方式",
+    "sortRecommended": "推荐",
+    "sortPriceAsc": "价格从低到高",
+    "sortPriceDesc": "价格从高到低",
+    "filterCategory": "类别",
+    "filterPrice": "价格区间",
+    "filterSize": "尺寸",
+    "filterKeyword": "搜索",
+    "searchPlaceholder": "输入商品名称或标签",
+    "addToCart": "加入购物车",
+    "noResults": "暂无符合条件的商品"
+  },
+  "product": {
+    "addToCart": "加入购物车",
+    "addToFavorites": "加入收藏",
+    "category": "分类",
+    "size": "尺寸",
+    "quantity": "数量",
+    "tags": "标签"
+  },
+  "cart": {
+    "title": "购物车",
+    "empty": "购物车是空的",
+    "continueShopping": "继续购物",
+    "checkout": "结账",
+    "remove": "删除",
+    "total": "合计",
+    "tabAll": "全部商品",
+    "tabDiscount": "降价优惠",
+    "selectAll": "全选",
+    "moveToFavorites": "移入收藏",
+    "filterCategory": "分类",
+    "filterStatus": "状态",
+    "statusAll": "全部",
+    "statusInStock": "有货",
+    "statusOutOfStock": "无货",
+    "searchPlaceholder": "搜索购物车内商品",
+    "settlementDetails": "结算明细",
+    "placeOrder": "下单购买",
+    "confirmMoveToFavorites": "确定要移入收藏吗？",
+    "confirmRemoveItems": "确定要删除选中的 {{count}} 件商品吗？",
+    "selectItemsToViewPrice": "选择商品查看实际支付价格",
+    "servicePlan": "计划",
+    "serviceGift": "赠品",
+    "serviceTime": "服务时间",
+    "afterSale": "售后",
+    "cancel": "取消",
+    "confirm": "确定"
+  },
+  "checkout": {
+    "title": "结账",
+    "name": "收货人",
+    "phone": "联系电话",
+    "address": "收货地址",
+    "submit": "提交订单",
+    "backToCart": "返回购物车",
+    "total": "合计",
+    "emptyMessage": "购物车为空，请先添加商品。"
+  },
+  "orderSuccess": {
+    "title": "订单提交成功",
+    "message": "感谢您的订单，我们已收到您的订单信息。",
+    "orderNumber": "订单号",
+    "backHome": "返回首页",
+    "viewOrders": "查看订单"
+  },
+  "about": {
+    "title": "关于我们",
+    "content": "ESG治理商城致力于推广可持续消费与绿色生活。我们精选符合环境、社会与公司治理理念的商品，帮助企业与个人轻松践行ESG。欢迎与我们一同为地球做出更好的选择。"
+  },
+  "contact": {
+    "title": "联系方式",
+    "email": "邮箱",
+    "phone": "电话",
+    "address": "地址",
+    "placeholder": "敬请通过以上方式与我们联系。"
+  },
+  "login": {
+    "title": "登录",
+    "username": "用户名",
+    "password": "密码",
+    "submit": "登录",
+    "placeholderUser": "请输入用户名",
+    "placeholderPwd": "请输入密码",
+    "success": "登录成功"
+  },
+  "account": {
+    "title": "个人中心",
+    "orders": "订单记录",
+    "noOrders": "暂无订单",
+    "orderId": "订单号",
+    "orderTime": "下单时间",
+    "orderTotal": "订单金额"
+  },
+  "favorites": {
+    "title": "收藏列表",
+    "empty": "暂无收藏商品",
+    "goShopping": "去逛逛"
+  },
+  "footer": {
+    "shopGuide": "购物说明",
+    "returns": "退换货政策",
+    "warranty": "保固维修"
+  }
+}

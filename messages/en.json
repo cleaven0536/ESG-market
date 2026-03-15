@@ -1,0 +1,133 @@
+{
+  "brand": "ESG Governance Mall",
+  "nav": {
+    "home": "Home",
+    "allProducts": "All Products",
+    "about": "About Us",
+    "contact": "Contact",
+    "cart": "Cart",
+    "account": "Account",
+    "favorites": "Favorites",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "home": {
+    "heroTitle": "Start Living Sustainably Today",
+    "heroSubtitle": "Together, Let's make earth happy!",
+    "heroDesc": "We connect businesses and individuals through green consumption and ESG values, so every choice lightens the load on our planet.",
+    "featuredTitle": "Featured Products",
+    "featuredCta": "View All",
+    "brandTitle": "About Our Brand",
+    "brandDesc": "ESG Governance Mall focuses on environment, social and governance. We curate green and sustainable products to help businesses and individuals participate in sustainable consumption.",
+    "ctaTitle": "Start Your Green Shopping Journey",
+    "ctaButton": "Browse All Products",
+    "impactTitle": "Our Impact",
+    "impactStats": "Building a sustainable future together"
+  },
+  "category": {
+    "title": "All Products",
+    "sort": "Sort by",
+    "sortRecommended": "Recommended",
+    "sortPriceAsc": "Price: Low to High",
+    "sortPriceDesc": "Price: High to Low",
+    "filterCategory": "Category",
+    "filterPrice": "Price Range",
+    "filterSize": "Size",
+    "filterKeyword": "Search",
+    "searchPlaceholder": "Product name or tags",
+    "addToCart": "Add to Cart",
+    "noResults": "No products match your filters"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "addToFavorites": "Add to Favorites",
+    "category": "Category",
+    "size": "Size",
+    "quantity": "Quantity",
+    "tags": "Tags"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue Shopping",
+    "checkout": "Checkout",
+    "remove": "Remove",
+    "total": "Total",
+    "tabAll": "All Items",
+    "tabDiscount": "Price Drop",
+    "selectAll": "Select All",
+    "moveToFavorites": "Move to Favorites",
+    "filterCategory": "Category",
+    "filterStatus": "Status",
+    "statusAll": "All",
+    "statusInStock": "In Stock",
+    "statusOutOfStock": "Out of Stock",
+    "searchPlaceholder": "Search cart items",
+    "settlementDetails": "Settlement",
+    "placeOrder": "Place Order",
+    "confirmMoveToFavorites": "Add selected items to favorites?",
+    "confirmRemoveItems": "Remove {{count}} selected item(s) from cart?",
+    "selectItemsToViewPrice": "Select items to see total",
+    "servicePlan": "Plan",
+    "serviceGift": "Gift",
+    "serviceTime": "Service period",
+    "afterSale": "After-sale",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "name": "Recipient Name",
+    "phone": "Phone",
+    "address": "Shipping Address",
+    "submit": "Place Order",
+    "backToCart": "Back to Cart",
+    "total": "Total",
+    "emptyMessage": "Your cart is empty. Please add items first."
+  },
+  "orderSuccess": {
+    "title": "Order Submitted",
+    "message": "Thank you. We have received your order.",
+    "orderNumber": "Order No.",
+    "backHome": "Back to Home",
+    "viewOrders": "View Orders"
+  },
+  "about": {
+    "title": "About Us",
+    "content": "ESG Governance Mall is dedicated to promoting sustainable consumption and green living. We curate products that align with environmental, social and governance values. Join us in making better choices for the planet."
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "placeholder": "Please reach out via the above channels."
+  },
+  "login": {
+    "title": "Login",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Login",
+    "placeholderUser": "Enter username",
+    "placeholderPwd": "Enter password",
+    "success": "Login successful"
+  },
+  "account": {
+    "title": "Account",
+    "orders": "Order History",
+    "noOrders": "No orders yet",
+    "orderId": "Order No.",
+    "orderTime": "Date",
+    "orderTotal": "Total"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "empty": "No favorites yet",
+    "goShopping": "Go Shopping"
+  },
+  "footer": {
+    "shopGuide": "Shopping Guide",
+    "returns": "Returns Policy",
+    "warranty": "Warranty"
+  }
+}
